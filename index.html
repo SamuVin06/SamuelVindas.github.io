@@ -1,437 +1,274 @@
-<!DOCTYPE HTML>
-<!--
-	Strata by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Web Portfolio Samuel Vindas</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
 
-		<!-- Header -->
-			<header id="header">
-				<div class="inner">
-					<a href="#" class="image avatar"><img src="images/Perfil pequeña.jpg" alt="" /></a>
-					<h1><strong>Samuel Vindas Gonzalez</strong><br />
-						Analyzing and visualizing data to <br />
-					make better and informed decisions
-				</div>
-			</header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Data Analyst Portfolio - Visualizing Insights">
+    <title>Data Analyst Portfolio | Insights & Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
 
-		<!-- Main -->
-			<div id="main">
+<body>
 
-				<!-- Profile Intro -->
-					<section id="one">
-						<header class="major">
-							<h2>ABOUT ME<br />
-							</h2>
-						</header>
-						<p>I am a data analyst enthusiast, passionate about the process to make data useful for better decisions, I possess skills in data collection and problem solving. I have proficient use of SQL, Power BI, Python, spreadsheets and Tableau.</p>
-						<ul class="actions">
-							<li><a href="https://docs.google.com/document/d/18NWETjIUR9Jh_4co9bJKBvpeJQasNPh0/edit?usp=sharing&ouid=117471318586403550480&rtpof=true&sd=true">My Resume</a></li>
-						</ul>
-					</section>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span class="text-gradient">Data</span>Viz<span style="color:var(--accent);">.</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#home" class="active">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
 
-				<!-- Two -->
-					<section id="two">
-						<h2>Recent Work</h2>
-						<div class="row">
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="https://github.com/SamuVin06/Porfolio-Projects/blob/main/london%20bikes%20sharing%20analysis.ipynb" class="image fit thumb"><img src="images/London Bike.jpg" alt="" /></a>
-								<h3>London Bike Sharing Analysis</h3>
-								<p>This project consist about a functional dashboard using Tableau to analyze public bike sharing in London focusing on how weather conditions could impact the number of rides, combining Python for data cleaning using Jupyter notebooks and Tableau for multifunctional data visualization.</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="https://github.com/SamuVin06/Porfolio-Projects/blob/main/Airbnb%20data%20anlysis.ipynb" class="image fit thumb"><img src="images/Airbnb.jpg" alt="" /></a>
-								<h3>New York City Airbnb Analysis</h3>
-								<p>Analyzing Airbnb’s open data from New York city and its problematic with short term rentals, using Python libraries to clean, analyze and visualize data in Jypiter notebook, and applying different methods like data exploration (EDA) and data sampling.</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="https://github.com/SamuVin06/Power-BI/blob/main/Worldwide%20imports%20Power%20BI%20dashboard%20README.md" class="image fit thumb"><img src="images/Wordimports.jpg" alt="" /></a>
-								<h3>World Wide Imports</h3>
-								<p>This a fully responsive Power Bi dashboard to display data from an OLTP sample database, using a SQL to create sales KPIs and using the appropriate visuals to display data.</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="https://github.com/SamuVin06/Porfolio-Projects/blob/main/International%20debt%20analysis.ipynb" class="image fit thumb"><img src="images/Bank.jpg" alt="" /></a>
-								<h3>World Bank Analysis</h3>
-								<p>This project is about exploratory data analysis of the World Bank international debt, using SQL in Jupyter notebooks to take advantage of Python libraries for quick data visualizations to identify debt indicators for countries and comparing them to understand their economical state.</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="https://github.com/SamuVin06/Power-BI/blob/main/E-commerce%20Sales%20Data_dashboard.pbix" class="image fit thumb"><img src="images/Ecommerce2.jpg" alt="" /></a>
-								<h3>E-commerce Sales</h3>
-								<p>A Power Bi report using a Kaggle dataset of an E-commerce company displaying specific sales insights for the different products through time.</p>
-							</article>
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="https://github.com/SamuVin06/Spreadsheets/blob/main/Bike%20Sales%20Analysis%20project.md" class="image fit thumb"><img src="images/Bike sales.jpg" alt="" /></a>
-								<h3>Bike Sales Analysis</h3>
-								<p>This project is about a fictional bike store that requires a sales analysis to understand what type of client is buying bikes, by collecting data from a survey, cleaning data, using pivot tables for analysis, and creating a functional dashboard to display the results, all this by using spreadsheets.</p>
-							</article>
-						</div>
-						<ul class="actions">
-							<li><a href="https://github.com/SamuVin06" class="button">Full Portfolio</a></li>
-						</ul>
-					</section>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-left">
+                    <div class="hero-content animate-on-scroll">
+                        <span class="hero-tagline">Hello, I'm Samuel, a Data Analyst</span>
+                        <h1>Turning Complex Data into <span class="text-gradient">Actionable Insights</span></h1>
+                        <p>I specialize in Python, SQL, and Power BI to build dashboards and uncover trends that drive
+                            business growth by making informed decisions.</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#projects" class="btn btn-primary">View Projects</a>
+                            <a href="#contact" class="btn btn-outline">Contact Me</a>
+                            <a href="https://docs.google.com/document/d/18NWETjIUR9Jh_4co9bJKBvpeJQasNPh0/edit?usp=sharing&ouid=117471318586403550480&rtpof=true&sd=true"
+                                class="btn btn-outline">View Resume</a>
+                        </div>
+                    </div>
 
-				<!-- Three -->
-					<section id="three">
-						<h2>Get In Touch</h2>
+                    <div class="skills-grid animate-on-scroll">
+                        <div class="skill-tag"><i class="fab fa-python"></i> Python</div>
+                        <div class="skill-tag"><i class="fas fa-database"></i> SQL</div>
+                        <div class="skill-tag"><i class="fas fa-chart-pie"></i> Power BI</div>
+                        <div class="skill-tag"><i class="fas fa-chart-bar"></i> Tableau</div>
+                        <div class="skill-tag"><i class="fab fa-r-project"></i> R</div>
+                        <div class="skill-tag"><i class="fas fa-file-excel"></i> Excel</div>
+                        <div class="skill-tag"><i class="fas fa-robot"></i> Machine Learning</div>
+                    </div>
+                </div>
 
-						
-							<div class="col-4 col-12-small">
-								<ul class="labeled-icons">
-									<li>
-										<h3 class="icon solid fa-home"><span class="label">Address</span></h3>
-										Alajuela, Costa Rica<br />
-										
-									</li>
-									<li>
-										<h3 class="icon solid fa-mobile-alt"><span class="label">Phone</span></h3>
-										+506 8595-5202
-									</li>
-									<li>
-										<h3 class="icon solid fa-envelope"><span class="label">Email</span></h3>
-										<a>samuel.vindasg@gmail.com</a>
-									</li>
-									<li>
-										<h3 class="icon brands fa-github"><span class="label">Github</span></h3>
-										<a href="https://github.com/SamuVin06">My Git Hub Profile</a>
-									</li>
-									<li>
-										<h3 class="icon brands fa-linkedin"><span class="label">LinkedIn</span></h3>
-										<a href="https://www.linkedin.com/in/samuel-vindas-8a5457266/">My LinkedIn Profile</a>
-									</li>
-								</ul>
-							</div>
-						</div>
-					</section>
+                <div class="hero-image-container animate-on-scroll">
+                    <img src="images/Perfil.jpg" alt="Profile Picture">
+                </div>
+            </div>
+        </div>
+    </section>
 
-				<!-- Four -->
-				<!--
-					<section id="four">
-						<h2>Elements</h2>
+    <!-- Experience/Stats -->
+    <section id="about" class="container animate-on-scroll">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">2+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">8+</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Client Satisfaction</div>
+            </div>
+        </div>
+    </section>
 
-						<section>
-							<h4>Text</h4>
-							<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-							This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-							This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-							<hr />
-							<header>
-								<h4>Heading with a Subtitle</h4>
-								<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-							</header>
-							<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-							<header>
-								<h5>Heading with a Subtitle</h5>
-								<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-							</header>
-							<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-							<hr />
-							<h2>Heading Level 2</h2>
-							<h3>Heading Level 3</h3>
-							<h4>Heading Level 4</h4>
-							<h5>Heading Level 5</h5>
-							<h6>Heading Level 6</h6>
-							<hr />
-							<h5>Blockquote</h5>
-							<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-							<h5>Preformatted</h5>
-							<pre><code>i = 0;
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="animate-on-scroll" style="font-size: 2.5rem; margin-bottom: 3rem;">Featured <span
+                    class="text-gradient">Projects</span></h2>
 
-while (!deck.isInOrder()) {
-print 'Iteration ' + i;
-deck.shuffle();
-i++;
-}
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <!-- Replace with actual project image -->
+                        <img src="images/Credit risk.jpg" alt="Sales Dashboard">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Pandas</span>
+                            <span class="project-tag">Sklearn</span>
+                        </div>
+                        <h3 class="project-title">Bank Credit Risk Prediction</h3>
+                        <p class="project-desc">Machine learning model capable of predicting credit risk with 74%
+                            accuracy using multiple variables.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/SamuVin06/Porfolio-Projects/blob/main/Bank_Credit_Risk_Prediction.ipynb"
+                                class="link-icon" title="View Project"><i class="fas fa-external-link-alt"></i>
+                                View Project</a>
+                        </div>
+                    </div>
+                </div>
 
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-						</section>
+                <!-- Project 2 -->
+                <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="project-image">
+                        <img src="images/london bike 2.jpg" alt="Customer Churn Analysis">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Pandas</span>
+                            <span class="project-tag">Tableau</span>
+                        </div>
+                        <h3 class="project-title">London Bike Sharing Usage Patterns</h3>
+                        <p class="project-desc">End-to-end analysis using Python for data processing and Tableau to
+                            visualize key metrics,
+                            identifying peak usage times and weather impacts on ridership.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/SamuVin06/Porfolio-Projects/blob/main/london%20bikes%20sharing%20analysis.ipynb"
+                                class="link-icon" title="View Project"><i class="fas fa-external-link-alt"></i>
+                                View Project</a>
+                        </div>
+                    </div>
+                </div>
 
-						<section>
-							<h4>Lists</h4>
-							<div class="row">
-								<div class="col-6 col-12-xsmall">
-									<h5>Unordered</h5>
-									<ul>
-										<li>Dolor pulvinar etiam magna etiam.</li>
-										<li>Sagittis adipiscing lorem eleifend.</li>
-										<li>Felis enim feugiat dolore viverra.</li>
-									</ul>
-									<h5>Alternate</h5>
-									<ul class="alt">
-										<li>Dolor pulvinar etiam magna etiam.</li>
-										<li>Sagittis adipiscing lorem eleifend.</li>
-										<li>Felis enim feugiat dolore viverra.</li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-xsmall">
-									<h5>Ordered</h5>
-									<ol>
-										<li>Dolor pulvinar etiam magna etiam.</li>
-										<li>Etiam vel felis at lorem sed viverra.</li>
-										<li>Felis enim feugiat dolore viverra.</li>
-										<li>Dolor pulvinar etiam magna etiam.</li>
-										<li>Etiam vel felis at lorem sed viverra.</li>
-										<li>Felis enim feugiat dolore viverra.</li>
-									</ol>
-									<h5>Icons</h5>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-										<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-										<li><a href="#" class="icon brands fa-tumblr"><span class="label">Tumblr</span></a></li>
-									</ul>
-								</div>
-							</div>
-							<h5>Actions</h5>
-							<ul class="actions">
-								<li><a href="#" class="button primary">Default</a></li>
-								<li><a href="#" class="button">Default</a></li>
-							</ul>
-							<ul class="actions small">
-								<li><a href="#" class="button primary small">Small</a></li>
-								<li><a href="#" class="button small">Small</a></li>
-							</ul>
-							<div class="row">
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary small">Small</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary fit">Default</a></li>
-										<li><a href="#" class="button fit">Default</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary small fit">Small</a></li>
-										<li><a href="#" class="button small fit">Small</a></li>
-									</ul>
-								</div>
-							</div>
-						</section>
+                <!-- Project 3 -->
+                <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="project-image">
+                        <img src="images/Airbnb.jpg" alt="Marketing Analytics">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Matplotlib</span>
+                        </div>
+                        <h3 class="project-title">Pricing Intelligence for NYC Airbnb Rentals</h3>
+                        <p class="project-desc">A Python-based study of the NYC rental market,
+                            identifying high-value locations and listing patterns to optimize host potential.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/SamuVin06/Porfolio-Projects/blob/main/Airbnb%20data%20anlysis.ipynb"
+                                class="link-icon" title="View Project"><i class="fas fa-external-link-alt"></i>
+                                View Project</a>
+                        </div>
+                    </div>
+                </div>
 
-						<section>
-							<h4>Table</h4>
-							<h5>Default</h5>
-							<div class="table-wrapper">
-								<table>
-									<thead>
-										<tr>
-											<th>Name</th>
-											<th>Description</th>
-											<th>Price</th>
-										</tr>
-									</thead>
-									<tbody>
-										<tr>
-											<td>Item One</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item Two</td>
-											<td>Vis ac commodo adipiscing arcu aliquet.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item Three</td>
-											<td> Morbi faucibus arcu accumsan lorem.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item Four</td>
-											<td>Vitae integer tempus condimentum.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item Five</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-									</tbody>
-									<tfoot>
-										<tr>
-											<td colspan="2"></td>
-											<td>100.00</td>
-										</tr>
-									</tfoot>
-								</table>
-							</div>
+                <!-- Project 4 -->
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <img src="images/dashboard worlwide imports.jpg" alt="Supply Chain">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">SQL</span>
+                            <span class="project-tag">Power BI</span>
+                        </div>
+                        <h3 class="project-title">Enterprise Sales Dashboard</h3>
+                        <p class="project-desc">Developed a comprehensive business intelligence solution with SQL and
+                            Power BI,
+                            visualizing key metrics across sales, purchasing, and stock levels to drive operational
+                            efficiency.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/SamuVin06/Power-BI/blob/main/Worldwide%20imports%20Power%20BI%20dashboard%20README.md"
+                                class="link-icon" title="View Project"><i class="fas fa-external-link-alt"></i>
+                                View Project</a>
+                        </div>
+                    </div>
+                </div>
 
-							<h5>Alternate</h5>
-							<div class="table-wrapper">
-								<table class="alt">
-									<thead>
-										<tr>
-											<th>Name</th>
-											<th>Description</th>
-											<th>Price</th>
-										</tr>
-									</thead>
-									<tbody>
-										<tr>
-											<td>Item One</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item Two</td>
-											<td>Vis ac commodo adipiscing arcu aliquet.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item Three</td>
-											<td> Morbi faucibus arcu accumsan lorem.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item Four</td>
-											<td>Vitae integer tempus condimentum.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item Five</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-									</tbody>
-									<tfoot>
-										<tr>
-											<td colspan="2"></td>
-											<td>100.00</td>
-										</tr>
-									</tfoot>
-								</table>
-							</div>
-						</section>
+                <!-- Project 5 -->
+                <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="project-image">
+                        <img src="images/ecommerce.jpg" alt="Financial Modeling">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Power BI</span>
+                            <span class="project-tag">Excel</span>
+                        </div>
+                        <h3 class="project-title">E-commerce Sales Performance Dashboard</h3>
+                        <p class="project-desc">Transformed raw e-commerce transaction data into visual insights,
+                            highlighting top-selling products and monthly growth metrics using Power BI.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/SamuVin06/Power-BI/blob/main/E-commerce%20Sales%20Data_dashboard.pbix"
+                                class="link-icon" title="View Project"><i class="fas fa-external-link-alt"></i>
+                                View Project</a>
+                        </div>
+                    </div>
+                </div>
 
-						<section>
-							<h4>Buttons</h4>
-							<ul class="actions">
-								<li><a href="#" class="button primary">Primary</a></li>
-								<li><a href="#" class="button">Default</a></li>
-							</ul>
-							<ul class="actions">
-								<li><a href="#" class="button large">Large</a></li>
-								<li><a href="#" class="button">Default</a></li>
-								<li><a href="#" class="button small">Small</a></li>
-							</ul>
-							<ul class="actions fit">
-								<li><a href="#" class="button primary fit">Fit</a></li>
-								<li><a href="#" class="button fit">Fit</a></li>
-							</ul>
-							<ul class="actions fit small">
-								<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-								<li><a href="#" class="button fit small">Fit + Small</a></li>
-							</ul>
-							<ul class="actions">
-								<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-								<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-							</ul>
-							<ul class="actions">
-								<li><span class="button primary disabled">Primary</span></li>
-								<li><span class="button disabled">Default</span></li>
-							</ul>
-						</section>
+                <!-- Project 6 -->
+                <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="project-image">
+                        <img src="images/Bike sales.jpg" alt="Healthcare Data">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Google Sheets</span>
+                            <span class="project-tag">Statistical Analysis</span>
+                        </div>
+                        <h3 class="project-title">Sales & Customer Profile Analysis</h3>
+                        <p class="project-desc">End-to-end analysis of customer survey data, involving data cleaning,
+                            pivot table analysis,
+                            and the creation of an interactive dashboard to identify buyer personas.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/SamuVin06/Spreadsheets/blob/main/Bike%20Sales%20Analysis%20project.md"
+                                class="link-icon" title="View Project"><i class="fas fa-external-link-alt"></i>
+                                View Project</a>
+                        </div>
+                    </div>
+                </div>
 
-						<section>
-							<h4>Form</h4>
-							<form method="post" action="#">
-								<div class="row gtr-uniform gtr-50">
-									<div class="col-6 col-12-xsmall">
-										<input type="text" name="demo-name" id="demo-name" value="" placeholder="Name" />
-									</div>
-									<div class="col-6 col-12-xsmall">
-										<input type="email" name="demo-email" id="demo-email" value="" placeholder="Email" />
-									</div>
-									<div class="col-12">
-										<select name="demo-category" id="demo-category">
-											<option value="">- Category -</option>
-											<option value="1">Manufacturing</option>
-											<option value="1">Shipping</option>
-											<option value="1">Administration</option>
-											<option value="1">Human Resources</option>
-										</select>
-									</div>
-									<div class="col-4 col-12-small">
-										<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-										<label for="demo-priority-low">Low Priority</label>
-									</div>
-									<div class="col-4 col-12-small">
-										<input type="radio" id="demo-priority-normal" name="demo-priority">
-										<label for="demo-priority-normal">Normal Priority</label>
-									</div>
-									<div class="col-4 col-12-small">
-										<input type="radio" id="demo-priority-high" name="demo-priority">
-										<label for="demo-priority-high">High Priority</label>
-									</div>
-									<div class="col-6 col-12-small">
-										<input type="checkbox" id="demo-copy" name="demo-copy">
-										<label for="demo-copy">Email me a copy of this message</label>
-									</div>
-									<div class="col-6 col-12-small">
-										<input type="checkbox" id="demo-human" name="demo-human" checked>
-										<label for="demo-human">I am a human and not a robot</label>
-									</div>
-									<div class="col-12">
-										<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-									</div>
-									<div class="col-12">
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</div>
-								</div>
-							</form>
-						</section>
+                <!-- View All Projects Card -->
+                <div class="project-card view-all-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <h3>Check more of my work</h3>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                        <a href="https://github.com/SamuVin06" target="_blank" class="btn btn-primary contact-btn">
+                            <i class="fab fa-github"></i> View GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/samuel-vindas-gonzalez-8a5457266/" target="_blank"
+                            class="btn btn-primary contact-btn" style="background: #0077b5;">
+                            <i class="fab fa-linkedin"></i> View LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+    </section>
 
-						<section>
-							<h4>Image</h4>
-							<h5>Fit</h5>
-							<div class="box alt">
-								<div class="row gtr-50 gtr-uniform">
-									<div class="col-12"><span class="image fit"><img src="images/fulls/05.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/01.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/02.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/03.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/04.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/05.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/06.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/03.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/02.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/thumbs/01.jpg" alt="" /></span></div>
-								</div>
-							</div>
-							<h5>Left &amp; Right</h5>
-							<p><span class="image left"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-							<p><span class="image right"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-						</section>
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-container animate-on-scroll">
+                <h2>Let's Work <span class="text-gradient">Together</span></h2>
+                <div class="contact-card">
+                    <p style="margin-bottom: 2rem; color: var(--text-muted);">
+                        I'm currently open to freelance projects and full-time opportunities.
+                        Feel free to reach out if you have a data challenge that needs solving.
+                    </p>
+                    <a href="mailto:samuel.vindasg@gmail.com" class="btn btn-primary contact-btn">
+                        <i class="far fa-envelope"></i> samuel.vindasg@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-					</section>
-				-->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Data Analyst Portfolio. Built with Modern Web Tech.</p>
+            <div style="margin-top: 1rem; font-size: 1.5rem;">
+                <a href="https://www.linkedin.com/in/samuel-vindas-gonzalez-8a5457266/" style="margin: 0 10px;"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/SamuVin06" style="margin: 0 10px;"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
 
-			</div>
+    <script src="script.js"></script>
+</body>
 
-
-
-	</body>
 </html>
